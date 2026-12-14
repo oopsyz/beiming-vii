@@ -4,6 +4,8 @@
 
 An original 60-second adaptation of the opening of Zhuangzi's *Free and Easy Wandering*. The side-to-front reveal and overhead pass share a 24 fps scene clock. A whale, Kun and Peng are articulated 3D meshes. All motion, lighting, surface intersections and camera projections are computed at render time.
 
+This project responds to questions about how GPT-6.3 Astra can help create a film. It demonstrates a code-driven production workflow in which an AI collaborator develops the scene, animation, rendering and sound as reproducible source code. ImageGen contributed design and texture material, while C++, CUDA and NVIDIA OptiX render the moving three-dimensional scene. The included Python code synthesizes the soundtrack, and FFmpeg encodes the film. The result illustrates one way to make a video with an AI collaborator and a programmable renderer. It does not establish how GPT-6.3 Astra generates video internally.
+
 ## Run from a clean extraction on Windows
 
 Keep the source and boards folders beside each other. Start PowerShell in their parent folder. Choose a working directory with space for the film, intermediates and dependencies. About 5 GB free is convenient.
