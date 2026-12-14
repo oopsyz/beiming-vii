@@ -1,5 +1,7 @@
 # Bei Ming VII / The Northern Deep
 
+[中文说明](README.zh-CN.md)
+
 An original 60-second adaptation of the opening of Zhuangzi's *Free and Easy Wandering*. The side-to-front reveal and overhead pass share a 24 fps scene clock. A whale, Kun and Peng are articulated 3D meshes. All motion, lighting, surface intersections and camera projections are computed at render time.
 
 ## Run from a clean extraction on Windows
